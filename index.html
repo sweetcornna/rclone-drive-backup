@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>rclone-drive-backup</title>
+<meta name="description" content="A personal tool that backs up files to its owner’s Google Drive.">
+<style>body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;max-width:42rem;margin:3rem auto;padding:0 1.25rem;color:#1c1e21;background:#fff}h1{font-size:1.7rem;margin-bottom:.25rem}h2{font-size:1.15rem;margin-top:2rem}a{color:#0b57d0}@media (prefers-color-scheme:dark){body{color:#e6e6e6;background:#17181a}a{color:#8ab4f8}}</style>
+</head>
+<body>
+<h1>rclone-drive-backup</h1>
+<p>A personal, non-commercial tool that copies its owner’s own files from their own computers to their own Google Drive, and checks that each copy arrived intact.</p>
+<h2>What it does</h2>
+<ul>
+<li>Uploads files the owner selects to folders in the owner’s Google Drive.</li>
+<li>Lists those folders and compares file sizes and checksums to confirm each backup.</li>
+<li>Downloads backed-up files again when the owner asks for them.</li>
+</ul>
+<h2>Why it asks for Google Drive access</h2>
+<p>Access to Google Drive is needed to write the backups, to verify them, and to restore them. The tool does nothing else with the account.</p>
+<h2>Who can use it</h2>
+<p>Only its owner. There is no public service, no sign-up and no server that collects data. Transfers are made with the open-source program <a href="https://rclone.org/">rclone</a> and small companion scripts. This tool is not affiliated with or endorsed by the rclone project or Google.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+</body>
+</html>
